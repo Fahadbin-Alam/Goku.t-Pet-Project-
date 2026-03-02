@@ -1,0 +1,52 @@
+<html>
+<head>
+<title>Virtual Goku Pet Documentation</title>
+</head>
+<body>
+
+<h1>Virtual Goku (Pet Project CS164)</h1>
+
+<h2>Backstory</h2>
+<p>
+Goku is a Saiyan warrior who constantly trains to become stronger. In this virtual pet simulation,
+the user takes care of Goku by feeding him, training with him, letting him rest, exploring for Dragon Balls,
+and even fusing to reach higher power levels. Like in the anime, Goku’s energy levels and moods change over time.
+If the user ignores him, his state changes automatically.
+</p>
+
+<h2>Description</h2>
+
+<h3>States:</h3>
+<ul>
+<li><b>0 - Base:</b> Normal state.</li>
+<li><b>1 - Hungry:</b> Goku needs food.</li>
+<li><b>2 - Training:</b> Goku is actively training.</li>
+<li><b>3 - Sleepy:</b> Goku is tired and needs rest.</li>
+<li><b>4 - Super Saiyan:</b> Goku powers up after intense training.</li>
+<li><b>5 - Fused:</b> Goku fuses for maximum power.</li>
+</ul>
+
+<h3>Interactions:</h3>
+<ul>
+<li>Eat – Feeds Goku and returns him to Base state.</li>
+<li>Train – Increases power and may lead to Super Saiyan.</li>
+<li>Nap – Moves Goku to Sleepy state.</li>
+<li>Explore – Searches for Dragon Balls.</li>
+<li>Fuse – Temporarily enters Fused state.</li>
+</ul>
+
+<h3>Timeout Behavior:</h3>
+<p>
+If the user does not interact with Goku, a timer automatically triggers state transitions.
+For example:
+</p>
+<ul>
+<li>Base → Hungry</li>
+<li>Hungry → Sleepy</li>
+<li>Super Saiyan → Sleepy (power drains)</li>
+<li>Fused → Sleepy (fusion ends)</li>
+</ul>
+
+
+</body>
+</html>
